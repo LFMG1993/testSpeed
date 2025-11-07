@@ -1,0 +1,12 @@
+{
+    "name": "leonardomontes/test-speed",
+    "authors": [
+        {
+            "name": "LFMG1993",
+            "email": "lfmontes662@soy.sena.edu.co"
+        }
+    ],
+    "require-dev": {
+        "robmorgan/phinx": "^0.16.10"
+    }
+}

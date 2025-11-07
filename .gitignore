@@ -1,0 +1,15 @@
+# Dependencias de Composer y Node
+ /vendor/
+ /node_modules/
+
+# Archivos de configuración y credenciales
+ phinx.php
+ servicios/conexion.php
+ tailwindcss
+
+# Archivos del sistema operativo macOS
+ .DS_Store
+
+ # Archivos de la IDE (IntelliJ)
+ /.idea/
+/tailwindcss
